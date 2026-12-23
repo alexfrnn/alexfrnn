@@ -1,4 +1,4 @@
-<p align="left"> Hi, I'm alex! I'm a platform engineer<br><br>
+<p align="left"> Hi, I'm alex! <br><br>
 
 I’m currently working on technology initiatives that drive business outcomes at consulting firm,<br>
 learning linux/docker/containers and looking to collaborate on OSS projects
